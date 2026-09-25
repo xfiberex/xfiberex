@@ -79,6 +79,7 @@
   <img src="https://img.shields.io/badge/Prisma%20Studio-2D3748?style=for-the-badge&logo=prisma&logoColor=fff" alt="Prisma Studio"/>
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
   <img src="https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B" alt="Vitest">
+  <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
 </div>
 
 ### 🧠 Principios
