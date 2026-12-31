@@ -36,21 +36,28 @@ Gestión de inventario con órdenes de compra y venta.
 
 `Node.js` `Express 5` `TypeScript` `Prisma` `PostgreSQL` `React` · [Backend](https://github.com/xfiberex/Stockly-B) · [Frontend](https://github.com/xfiberex/Stockly-F)
 
-### Sistema de Ventas Web: ASP.NET Core MVC
-Ventas, inventario, roles y comprobantes en PDF, con arquitectura en capas.
+### Task Management System: Blazor + ASP.NET Core
+Gestión de tareas recurrentes y de calendario. La idea surgió de mi trabajo en operaciones de TI, donde el seguimiento
+de tareas es parte del día a día.
 
-`C#` `ASP.NET Core MVC` `EF Core` `SQL Server` · [Código](https://github.com/xfiberex/SistemaVenta_ASP.NET_CORE_MVC)
+- Roles y permisos por menú, disponibilidad por días e historial de procesos
+- Servicio en segundo plano que controla la expiración de las tareas
+
+`Blazor WebAssembly` `ASP.NET Core` `.NET 10` `SQL Server` · [Código](https://github.com/xfiberex/S_Blazor_TDApp)
 
 ### WingetUSoft: escritorio para Windows
 Interfaz gráfica para buscar, instalar, actualizar y desinstalar programas con winget.
 
 `C#` `.NET 10` `WinUI 3` · [Código y descargas](https://github.com/xfiberex/WingetUSoft)
 
+También: [Sistema de Ventas Web](https://github.com/xfiberex/SistemaVenta_ASP.NET_CORE_MVC), que partió de un curso de
+ASP.NET Core MVC y después migré a .NET 10.
+
 ## Stack
 
 | | |
 |---|---|
-| **.NET** | C#, ASP.NET Core (MVC y Web API), Entity Framework Core, Blazor, WinUI 3 |
+| **.NET** | C#, ASP.NET Core (MVC y Web API), Blazor, Entity Framework Core, WinUI 3 |
 | **PERN** | PostgreSQL, Express, React, Node.js, TypeScript, Prisma |
 | **Datos** | SQL Server, PostgreSQL |
 | **Pruebas y entrega** | xUnit, Jest, Vitest, Playwright, Docker, GitHub Actions |
